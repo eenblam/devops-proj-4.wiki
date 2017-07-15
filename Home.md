@@ -39,4 +39,4 @@ Objective: Gain experience with provisioning and setup of Linux server and inter
 
 ## Notes
 
-You can use any sources you want (Google search, Stack Overflow, classmates). Site any external sources. 
+You can use any sources you want (Google search, Stack Overflow, classmates). Cite any external sources. 
